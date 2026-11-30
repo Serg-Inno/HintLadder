@@ -1,0 +1,82 @@
+{
+  "$schema": "https://developers.reddit.com/schema/config-file.v1.json",
+  "name": "hint-ladder",
+  "post": {
+    "dir": "dist/client",
+    "entrypoints": {
+      "default": {
+        "inline": true,
+        "entry": "splash.html"
+      },
+      "game": {
+        "entry": "game.html"
+      }
+    }
+  },
+  "server": {
+    "dir": "dist/server",
+    "entry": "index.cjs"
+  },
+  "menu": {
+    "items": [
+      {
+        "label": "Create a new post",
+        "description": "hint-ladder",
+        "location": "subreddit",
+        "forUserType": "moderator",
+        "endpoint": "/internal/menu/post-create"
+      },
+      {
+        "label": "Build tomorrow's set now",
+        "description": "Lock tomorrow's puzzle set",
+        "location": "subreddit",
+        "forUserType": "moderator",
+        "endpoint": "/internal/menu/build-set"
+      },
+      {
+        "label": "Import event feed",
+        "description": "Import verified event candidates",
+        "location": "subreddit",
+        "forUserType": "moderator",
+        "endpoint": "/internal/menu/import-events"
+      },
+      {
+        "label": "Import custom puzzles",
+        "description": "Import puzzle JSON array",
+        "location": "subreddit",
+        "forUserType": "moderator",
+        "endpoint": "/internal/menu/import-puzzles"
+      }
+    ]
+  },
+  "forms": {
+    "importEventsForm": "/internal/form/import-events-submit",
+    "importPuzzlesForm": "/internal/form/import-puzzles-submit"
+  },
+  "triggers": {
+    "onAppInstall": "/internal/triggers/on-app-install"
+  },
+  "scheduler": {
+    "tasks": {
+      "daily-post": {
+        "endpoint": "/internal/scheduler/daily-post",
+        "cron": "0 0 * * *"
+      },
+      "publish-set": {
+        "endpoint": "/internal/scheduler/publish-set",
+        "cron": "0 22 * * *"
+      },
+      "collect-topics": {
+        "endpoint": "/internal/scheduler/collect-topics",
+        "cron": "0 1 * * *"
+      }
+    }
+  },
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "vite build"
+  },
+  "dev": {
+    "subreddit": "hint_ladder_dev"
+  }
+}

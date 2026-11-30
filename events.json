@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "generatedAt": 1796038122258,
+  "expiresAt": 1796642922258,
+  "candidates": [
+    {
+      "title": "World Cup Final",
+      "kind": "sports",
+      "category": "Sport",
+      "date": "2026-12-04",
+      "facts": [
+        "The pinnacle global championship match in association football.",
+        "Contested every four years by national member teams.",
+        "Watched by over one billion viewers across the globe.",
+        "Winners hoist the iconic solid eighteen-carat gold trophy."
+      ],
+      "popularity": 0.98,
+      "sourceName": "Global Sports Data",
+      "sourceUrl": "https://fifa.com",
+      "id": "event_sports_9977550096",
+      "safetyFlags": [],
+      "fetchedAt": 1796038122258
+    },
+    {
+      "title": "James Webb Space Telescope",
+      "kind": "science",
+      "category": "Science",
+      "date": "2026-12-01",
+      "facts": [
+        "The most powerful infrared space observatory ever built.",
+        "Operates around Lagrange Point 2 a million miles from Earth.",
+        "Features an iconic gold-plated beryllium hexagonal mirror array.",
+        "Observes the earliest stars and atmospheres of distant exoplanets."
+      ],
+      "popularity": 0.95,
+      "sourceName": "Space Exploration News",
+      "sourceUrl": "https://science.nasa.gov",
+      "id": "event_science_9ab6f2c2c6",
+      "safetyFlags": [],
+      "fetchedAt": 1796038122258
+    },
+    {
+      "title": "The Lord of the Rings",
+      "kind": "release",
+      "category": "Movie",
+      "date": "2026-12-03",
+      "facts": [
+        "Epic fantasy cinematic trilogy directed by Peter Jackson.",
+        "Follows a hobbit journeying to Mount Doom to destroy a ring.",
+        "Filmed across the dramatic landscapes of New Zealand.",
+        "Won seventeen Academy Awards including Best Picture."
+      ],
+      "popularity": 0.94,
+      "sourceName": "Film Archives Database",
+      "sourceUrl": "https://imdb.com",
+      "id": "event_release_4bac28c0c4",
+      "safetyFlags": [],
+      "fetchedAt": 1796038122258
+    },
+    {
+      "title": "Super Mario Odyssey",
+      "kind": "release",
+      "category": "Game",
+      "date": "2026-12-02",
+      "facts": [
+        "Critically acclaimed sandbox 3D platformer game.",
+        "Features a sentient cap that lets you capture and control objects.",
+        "Travels across diverse kingdoms in an airship powered by Power Moons.",
+        "Created by Nintendo for their hybrid gaming console."
+      ],
+      "popularity": 0.92,
+      "sourceName": "Official Gaming Database",
+      "sourceUrl": "https://nintendo.com",
+      "id": "event_release_0df8f3a7e8",
+      "safetyFlags": [],
+      "fetchedAt": 1796038122258
+    },
+    {
+      "title": "Smart Glasses",
+      "kind": "release",
+      "category": "Tech",
+      "date": "2026-12-05",
+      "facts": [
+        "Wearable computing eyewear displaying digital augmented reality.",
+        "Equipped with micro-projectors, audio speakers, and camera sensors.",
+        "Allows hands-free navigation, messaging, and translation.",
+        "The next frontier in personal wearable consumer electronics."
+      ],
+      "popularity": 0.88,
+      "sourceName": "Tech Announcements Feed",
+      "sourceUrl": "https://techcrunch.com",
+      "id": "event_release_27a31153aa",
+      "safetyFlags": [],
+      "fetchedAt": 1796038122258
+    }
+  ],
+  "signature": "f21873db4671a1733ef95453f978ca74f7254d1bb6e37f53bb62fbed097e2b5f"
+}

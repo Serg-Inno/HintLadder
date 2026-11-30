@@ -1,0 +1,97 @@
+:root {
+  --hl-bg: #FFE600;
+  --hl-ink: #111111;
+  --hl-purple: #5B21D6;
+  --hl-purple-hover: #4C1D95;
+  --hl-cyan: #22C7E8;
+  --hl-white: #FFFFFF;
+  --hl-pink: #FF5FA2;
+  --hl-green: #2BD576;
+  --hl-red: #FF4D4D;
+  --hl-locked: #E5E7EB;
+  --hl-locked-text: #6B7280;
+}
+
+body {
+  background-color: var(--hl-bg);
+  color: var(--hl-ink);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  user-select: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Neo-brutalist cartoon styling */
+.hl-card {
+  background-color: var(--hl-white);
+  border: 3px solid var(--hl-ink);
+  box-shadow: 4px 4px 0px var(--hl-ink);
+  border-radius: 14px;
+}
+
+.hl-btn-purple {
+  background-color: var(--hl-purple);
+  color: var(--hl-white);
+  border: 3px solid var(--hl-ink);
+  box-shadow: 4px 4px 0px var(--hl-ink);
+  border-radius: 14px;
+  font-weight: 700;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+  cursor: pointer;
+}
+
+.hl-btn-purple:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px var(--hl-ink);
+}
+
+.hl-btn-pink {
+  background-color: var(--hl-pink);
+  color: var(--hl-white);
+  border: 3px solid var(--hl-ink);
+  box-shadow: 4px 4px 0px var(--hl-ink);
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.hl-btn-pink:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px var(--hl-ink);
+}
+
+.hl-title-stroke {
+  color: var(--hl-purple);
+  -webkit-text-stroke: 2px var(--hl-ink);
+  text-shadow: 3px 3px 0px var(--hl-ink);
+}
+
+.hl-title-cyan {
+  color: var(--hl-cyan);
+  -webkit-text-stroke: 2px #0B4F6C;
+  text-shadow: 3px 3px 0px #0B4F6C;
+}
+
+.hl-text-outline {
+  color: var(--hl-white);
+  -webkit-text-stroke: 1.5px var(--hl-ink);
+  text-shadow: 2px 2px 0px var(--hl-ink);
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-6px); }
+  40%, 80% { transform: translateX(6px); }
+}
+
+.animate-shake {
+  animation: shake 0.35s ease-in-out;
+}
+
+@keyframes popIn {
+  0% { transform: scale(0.94); opacity: 0.6; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.animate-pop {
+  animation: popIn 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
